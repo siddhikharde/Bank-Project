@@ -73,7 +73,7 @@ a{
    <input type="text" name="ucpass" placeholder="Confirm Password">
    <div class="btn-container">
      <button type="submit"class="btn btn-costom " >Sign Up</button>
-     <a href="">Login</a>
+     <a href="login.jsp">Login</a>
    </div>
     
   </form>
