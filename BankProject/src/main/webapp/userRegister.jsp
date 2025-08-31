@@ -9,7 +9,7 @@
 <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
 <meta charset="UTF-8">
-<title>Insert title here</title>
+<title>Registration</title>
 <style>
 .container{
  display:flex;
@@ -19,7 +19,7 @@
  background-color:white;
  border-radius:8px;
  width:300px;
- padding:20px;
+ padding:30px 25px;
  margin-top:30px;
  border:2px solid #052c65;
 }
@@ -41,7 +41,7 @@ p{
 width:100%;
 padding:10px;
 text-align:start;
-font-sixe:28px;
+font-sixe:32px;
 color:#052c65;
 font-weight:700;
 }
@@ -50,19 +50,31 @@ background-color:#052c65;
 color:white;
 
 }
-
+.btn-container{
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+}
+a{
+ text-decoration:none;
+ color:#052c65;
+ font-weight:500;
+}
 </style>
 </head>
 <body>
 
  <div class="container">
    <p>Sign Up</p>
-   <form action="" method="post">
-   <input type="text" name="t1" placeholder="Name">
-   <input type="text" name="t2" placeholder="Email">
-   <input type="text" name="t3" placeholder="Password">
-   <input type="text" name="t4" placeholder="Confirm Password">
-   <button type="submit"class="btn btn-costom " >Sign Up</button>
+   <form action="saveUser.jsp" method="post">
+   <input type="text" name="uname" placeholder="Name">
+   <input type="text" name="uemail" placeholder="Email">
+   <input type="text" name="upass" placeholder="Password">
+   <input type="text" name="ucpass" placeholder="Confirm Password">
+   <div class="btn-container">
+     <button type="submit"class="btn btn-costom " >Sign Up</button>
+     <a href="">Login</a>
+   </div>
     
   </form>
  </div>
